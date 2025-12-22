@@ -1,6 +1,10 @@
 *.csv
 *.parquet
+*.npy
+.DS_Store
 
 /data/
 /embs/
 /endex/
+
+/catboost_info/
